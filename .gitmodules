@@ -1,0 +1,3 @@
+[submodule "external/face-parsing"]
+	path = external/face-parsing
+	url = https://github.com/yakhyo/face-parsing.git

@@ -8,3 +8,62 @@ models/*.pt
 models/*.safetensors
 data/reference_features.csv
 .env
+
+# =====================================
+# AGEL Final Research Prototype
+# =====================================
+
+# Development backups
+backups/
+*.bak
+*.bak_*
+*.backup-*
+*_before_*.py
+
+# Personal history databases
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-wal
+*.db-shm
+
+# Generated outputs and private evaluation data
+/outputs/
+/evaluation/
+/data/photos/
+/data/uploads/
+/data/private/
+
+# External downloaded research repositories
+/external/smirk/
+/external/ffhq-wrinkle-dataset/
+
+# Pretrained model weights
+*.pth
+*.pt
+*.pkl
+*.ckpt
+*.safetensors
+*.onnx
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
