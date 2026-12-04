@@ -1,11 +1,11 @@
 ﻿# AGEL | Expression-Aware AI Facial Wrinkle Monitoring
 
-![Version](https://img.shields.io/badge/version-1.0-00897B)
+![Version](https://img.shields.io/badge/Version-1.0-blue)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C)
-![FastAPI](https://img.shields.io/badge/FastAPI-Model%20Serving-009688)
+![FastAPI](https://img.shields.io/badge/FastAPI-Model%20Serving-green)
 ![CUDA](https://img.shields.io/badge/CUDA-GPU%20Accelerated-76B900)
-![Status](https://img.shields.io/badge/status-Research%20Prototype-00897B)
+![Status](https://img.shields.io/badge/Status-Research%20Prototype-brightgreen)
 
 **An end-to-end AI application integrating computer vision,
 deep learning, and expression-aware facial analysis.**
@@ -317,3 +317,4 @@ remain subject to their respective licenses and usage terms.
 **AGEL v1.0**
 
 Computer Vision | Deep Learning | AI Engineering | Model Serving
+
